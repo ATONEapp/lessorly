@@ -39,4 +39,4 @@ Lessorly is a business and property-management utility intended for adults and i
 If we update this Privacy Policy, we will post the revised version here and update the effective date above.
 
 ## 9. Contact Us
-If you have questions about this Privacy Policy, please contact us at **[Your Contact Email]**.
+If you have questions about this Privacy Policy, please contact us at: neglect.20-babbler@icloud.com
